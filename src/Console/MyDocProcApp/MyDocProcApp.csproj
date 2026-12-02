@@ -6,14 +6,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CommonHelpers" Version="1.7.0" />
+    <PackageReference Include="CommonHelpers" Version="1.8.0" />
     <PackageReference Include="Spectre.Console" Version="0.57.2" />
-    <PackageReference Include="Telerik.Documents.Core" Version="2026.4.1109" />
-    <PackageReference Include="Telerik.Documents.Spreadsheet" Version="2026.4.1109" />
-    <PackageReference Include="Telerik.Documents.Spreadsheet.FormatProviders.OpenXml" Version="2026.4.1109" />
-    <PackageReference Include="Telerik.Documents.Spreadsheet.FormatProviders.Pdf" Version="2026.4.1109" />
-    <PackageReference Include="Telerik.Documents.SpreadsheetStreaming" Version="2026.4.1109" />
-    <PackageReference Include="Telerik.Licensing" Version="1.12.0" />
-    <PackageReference Include="Telerik.Zip" Version="2026.4.1109" />
+    <PackageReference Include="Telerik.Documents.Core" Version="2026.4.1127" />
+    <PackageReference Include="Telerik.Documents.Spreadsheet" Version="2026.4.1127" />
+    <PackageReference Include="Telerik.Documents.Spreadsheet.FormatProviders.OpenXml" Version="2026.4.1127" />
+    <PackageReference Include="Telerik.Documents.Spreadsheet.FormatProviders.Pdf" Version="2026.4.1127" />
+    <PackageReference Include="Telerik.Documents.SpreadsheetStreaming" Version="2026.4.1127" />
+    <PackageReference Include="Telerik.Licensing" Version="1.12.2" />
+    <PackageReference Include="Telerik.Zip" Version="2026.4.1127" />
   </ItemGroup>
 </Project>

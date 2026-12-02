@@ -126,16 +126,16 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Telerik.Licensing">
-      <Version>1.12.0</Version>
+      <Version>1.12.2</Version>
     </PackageReference>
     <PackageReference Include="Telerik.UI.for.WinForms.GridView">
-      <Version>2026.4.1111</Version>
+      <Version>2026.4.1202</Version>
     </PackageReference>
     <PackageReference Include="Telerik.UI.for.WinForms.PdfViewer">
-      <Version>2026.4.1111</Version>
+      <Version>2026.4.1202</Version>
     </PackageReference>
     <PackageReference Include="Telerik.UI.for.WinForms.SyntaxEditor">
-      <Version>2026.4.1111</Version>
+      <Version>2026.4.1202</Version>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
