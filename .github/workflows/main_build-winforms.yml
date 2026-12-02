@@ -16,10 +16,9 @@ env:
   TELERIK_PASSWORD: ${{secrets.TELERIK_NUGET_KEY}} # Variable name used in the nuget.config file
   TELERIK_LICENSE: ${{secrets.TELERIK_LICENSE_KEY}} # Used when compiling the project
   CSPROJ_PATH: "src/WinForms/MyWinFormsApp/MyWinFormsApp.csproj"
-  NUGETCONFIG_PATH: "src/NuGet.Config"
 
 jobs:
-  # A job that builds a .NET Framework WPF application using Telerik UI for WinForms
+  # A job that builds a .NET Framework WinForms application using Telerik UI for WinForms
   build_desktop:
     name: "🪟 Build WinForms"
     runs-on: windows-latest # WinForms apps must be built on Windows runners
@@ -39,12 +38,9 @@ jobs:
     - name: "🛠️ Setup MSBuild.exe"
       uses: microsoft/setup-msbuild@v3
 
-    - name: "🗑️ Delete NuGet Config so we can use only nuget.org"
-      run: rm ${{env.NUGETCONFIG_PATH}}
-
     - name: "📥 NuGet Restore"
       run: dotnet restore ${{env.CSPROJ_PATH}} --runtime win-${{matrix.platform}}
 
     # Use msbuild to compile the .NET Framework WinForms project
     - name: "🪟 Build the WinForms application"
-      run: msbuild ${{env.CSPROJ_PATH}} /t:Restore /p:Configuration=${{matrix.configuration}} /p:RuntimeIdentifier=win-${{matrix.platform}}
+      run: msbuild ${{env.CSPROJ_PATH}} /t:Build /p:Configuration=${{matrix.configuration}} /p:PlatformTarget=${{matrix.platform}} /p:RuntimeIdentifier=win-${{matrix.platform}}
