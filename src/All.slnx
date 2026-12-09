@@ -16,7 +16,7 @@
       <BuildType Solution="Ad-Hoc|*" Project="Release" />
       <BuildType Solution="AppStore|*" Project="Release" />
     </Project>
-    <Project Path="WinForms/MyWinFormsApp/MyWinFormsApp.csproj">
+    <Project Path="WinForms/MyWinFormsApp/MyWinFormsApp.csproj" Id="999ddeb3-4cda-441d-b980-3bc43b654237">
       <BuildType Solution="Ad-Hoc|*" Project="Debug" />
       <BuildType Solution="AppStore|*" Project="Debug" />
       <Platform Project="x86" />
@@ -32,7 +32,7 @@
       <Platform Solution="*|x86" Project="x86" />
       <Deploy />
     </Project>
-    <Project Path="Wpf/MyWpfApp/MyWpfApp.csproj">
+    <Project Path="Wpf/MyWpfApp/MyWpfApp.csproj" Id="2f4484ca-d992-44f2-ab3b-5c9f1ad83ab0">
       <BuildType Solution="Ad-Hoc|*" Project="Debug" />
       <BuildType Solution="AppStore|*" Project="Debug" />
       <Platform Project="x86" />
@@ -46,7 +46,7 @@
     </Project>
   </Folder>
   <Folder Name="/Web/">
-    <Project Path="Ajax/MySite.Web/MySite.Web.csproj">
+    <Project Path="Ajax/MySite.Web/MySite.Web.csproj" Id="ed3d7a4c-2473-41e1-87e7-428dbb517bd8">
       <BuildType Solution="Ad-Hoc|*" Project="Release" />
       <BuildType Solution="AppStore|*" Project="Release" />
     </Project>
