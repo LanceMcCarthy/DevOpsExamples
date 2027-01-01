@@ -50,7 +50,7 @@
     "@angular/cli": "22.1.0",
     "@angular/compiler-cli": "22.1.0",
     "@types/jasmine": "~7.0.0",
-    "jasmine-core": "~7.0.2",
+    "jasmine-core": "~7.1.0",
     "karma": "~6.4.4",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage": "~2.2.1",
